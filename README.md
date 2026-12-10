@@ -266,7 +266,7 @@ http://localhost:8080/online-lms/
 
 ## 16. Repository Link
 
-- **GitHub Repository:** `https://github.com/<your-username>/TRAM-ONLINE-MANAGEMENT-SYSTEM-LMS` *(Replace with your actual repository URL)*
+- **GitHub Repository:**https://github.com/tusharhere10-beep/TRAM-LMS-LEARNING-MANAGEMENT-SYSTEM
 
 ---
 
