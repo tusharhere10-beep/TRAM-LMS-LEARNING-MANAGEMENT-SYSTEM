@@ -1,0 +1,42 @@
+# Compiled Java class files
+*.class
+
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# Log files
+*.log
+
+# IDE configuration files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# BlueJ & temporary files
+*.ctxt
+.mtj.tmp/
+.DS_Store
+Thumbs.db
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.tar.gz
+*.rar
+
+# Local sensitive config overrides (keep db.properties.example tracked)
+.env
+.env.local
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*

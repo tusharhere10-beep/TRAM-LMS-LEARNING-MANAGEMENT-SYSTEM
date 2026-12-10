@@ -1,0 +1,12 @@
+{
+  "name": "online-lms-preview",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AI Studio Interactive Preview Server for the Java Servlet/JSP/MySQL Online LMS Review 2 Project",
+  "scripts": {
+    "dev": "node preview-server.mjs",
+    "start": "node preview-server.mjs",
+    "build": "node --check preview-server.mjs",
+    "lint": "node --check preview-server.mjs && node --check src/main/webapp/js/main.js"
+  }
+}
